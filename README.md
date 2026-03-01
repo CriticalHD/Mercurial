@@ -1,5 +1,5 @@
 # Mercurial
-Chromeos fwmp removal
+Chromeos fwmp clearing
 
 
 ##
